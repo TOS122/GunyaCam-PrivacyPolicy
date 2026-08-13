@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+:root { color-scheme: dark; --ink:#f7f4f2; --muted:#b7afb8; --card:#171318; --line:#312832; --yellow:#ffd43b; --pink:#ff4f87; }
+* { box-sizing: border-box; }
+body { margin:0; background:radial-gradient(circle at 85% 0%,#3b122c 0,transparent 28rem),#0b090c; color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",sans-serif; line-height:1.85; }
+main { width:min(850px,calc(100% - 36px)); margin:auto; }
+.hero { display:flex; align-items:center; gap:24px; padding:72px 0 42px; border-bottom:1px solid var(--line); }
+.mark { display:grid; place-items:center; width:82px; aspect-ratio:1; flex:none; border-radius:27px; background:linear-gradient(135deg,var(--yellow),#ff8a36 55%,var(--pink)); color:#16100a; font-weight:900; font-size:48px; transform:rotate(-5deg); box-shadow:0 14px 45px #ff4f8730; }
+.eyebrow { margin:0; color:var(--yellow); font-size:.78rem; font-weight:800; letter-spacing:.18em; }
+h1 { margin:4px 0 0; font-size:clamp(2rem,6vw,3.6rem); line-height:1.2; letter-spacing:-.04em; }
+.subtitle { margin:4px 0 0; color:var(--muted); }
+.summary { display:grid; gap:5px; margin:34px 0; padding:24px 26px; border:1px solid #594424; border-radius:20px; background:linear-gradient(125deg,#2b2111,#20121b); }
+.summary strong { color:var(--yellow); font-size:1.12rem; }
+.summary span,p,li,dd { color:#d1cbd2; }
+article { padding-bottom:70px; }
+section { padding:35px 0; border-bottom:1px solid var(--line); }
+.sectionTitle { display:flex; align-items:center; gap:13px; margin-bottom:14px; }
+.sectionTitle span { color:var(--pink); font-weight:800; font-size:.8rem; letter-spacing:.08em; }
+h2 { margin:0; font-size:1.35rem; }
+p { margin:9px 0; }
+ul { margin:14px 0; padding-left:1.35rem; }
+li::marker { color:var(--yellow); }
+dl { display:grid; gap:10px; margin:18px 0; }
+dl div { display:grid; grid-template-columns:130px 1fr; gap:18px; padding:14px 16px; border-radius:13px; background:var(--card); }
+dt { font-weight:750; color:var(--ink); }
+dd { margin:0; }
+.updated { margin-top:34px; color:var(--muted); font-size:.9rem; }
+footer { padding:28px 0 48px; border-top:1px solid var(--line); color:#7f7680; font-size:.8rem; text-align:center; }
+@media(max-width:560px){ .hero{padding-top:45px;gap:15px}.mark{width:62px;border-radius:20px;font-size:36px}dl div{grid-template-columns:1fr;gap:2px}.summary{padding:20px} }
