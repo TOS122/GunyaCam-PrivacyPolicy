@@ -1,4 +1,17 @@
-# vinext-starter
+# GunyaCam Privacy Policy
+
+Public privacy policy for GunyaCam / ぐにゃカメラ.
+
+GitHub Pages serves the static site from `index.html` on the `main` branch.
+
+The remaining Next/vinext source is retained as the editable source version of
+the same policy.
+
+## Local preview
+
+Open `index.html` in a browser, or run any static web server in this directory.
+
+## Original development setup
 
 A clean full-stack starter running on
 [vinext](https://github.com/cloudflare/vinext), with optional Cloudflare D1 and
