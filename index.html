@@ -28,7 +28,7 @@
         <h2 id="ja-title">日本語</h2>
         <div class="summary">
           <strong>画像は端末内で加工されます。</strong>
-          <span>撮影画像や選択した写真を、ぐにゃカメラ独自の外部サーバーへ送信することはありません。</span>
+          <span>撮影画像、選択した写真、顔データを、開発者、広告事業者、その他のサーバーへ送信することはありません。</span>
         </div>
 
         <p>ぐにゃカメラ（以下「本アプリ」）は、利用者のプライバシーを尊重し、以下の方針に従って情報を取り扱います。</p>
@@ -44,7 +44,7 @@
             <h3><span>02</span> 写真・カメラの取り扱い</h3>
             <p>カメラ映像、撮影画像、写真ライブラリから選択した画像は、フィルター加工および保存・共有機能を提供する目的にのみ使用します。</p>
             <ul>
-              <li>画像処理は原則として端末内で完結します。</li>
+              <li>画像処理はすべて端末内で完結します。</li>
               <li>画像や顔の特徴量を本アプリ独自の外部サーバーへ送信しません。</li>
               <li>顔認証、本人識別、人物属性の判定は行いません。</li>
               <li>撮影画像は、利用者が保存操作を行った場合のみ写真ライブラリへ保存されます。</li>
@@ -52,44 +52,55 @@
           </section>
 
           <section>
-            <h3><span>03</span> アクセス権限</h3>
+            <h3><span>03</span> 顔データの取り扱い（収集しません）</h3>
+            <p>本アプリおよび開発者は、顔データを収集しません。利用者が自ら撮影または選択した画像に顔が写っている場合、本アプリは編集セッション中にその画像の画素へアクセスしますが、顔の有無を検出せず、顔メッシュ、顔マップ、顔のランドマーク、顔の座標、特徴量、テンプレート、識別子、生体認証情報、年齢・性別・感情その他の人物属性を抽出、生成または解析しません。</p>
+            <ul>
+              <li><strong>利用目的：</strong>利用者が選択したCore Imageフィルターを、画像全体または利用者が指定した位置へ端末内で適用するためだけに使用します。顔認識、認証、本人特定、プロファイリング、広告、マーケティングには使用しません。</li>
+              <li><strong>共有・外部送信：</strong>画像または顔データを、開発者のサーバー、Google AdMob、分析事業者、その他の第三者へ自動的に送信、開示、販売または共有しません。AdMobが画像または顔データへアクセスすることはありません。利用者が「共有」を明示的に選択した場合に限り、iOSの共有シートを通じ、利用者が選んだ送信先へ加工済み画像が渡されます。</li>
+              <li><strong>保存・保持期間：</strong>画像は編集中のみ端末の一時メモリで処理され、編集セッション終了後に本アプリが保持することはありません。顔データをサーバー、データベースまたは端末内の独自ファイルへ保存しないため、開発者による保持期間はありません。</li>
+              <li><strong>削除：</strong>編集セッションを終了すると一時的な画像は破棄されます。利用者が「保存」を選択した場合、加工済み画像は利用者自身の写真ライブラリに保存され、利用者が写真アプリから削除するまで保持されます。開発者はその画像のコピーを保有しません。</li>
+            </ul>
+          </section>
+
+          <section>
+            <h3><span>04</span> アクセス権限</h3>
             <p>本アプリは、機能を提供するため必要なタイミングで、カメラ、写真ライブラリ、および対応する機能を利用する場合はマイクへのアクセスを求めることがあります。権限は端末の設定からいつでも変更できます。</p>
           </section>
 
           <section>
-            <h3><span>04</span> 広告配信・外部送信</h3>
+            <h3><span>05</span> 広告配信・外部送信</h3>
             <p>本アプリは広告配信にGoogle AdMob（Google Mobile Ads SDK）を利用します。広告表示、配信測定、不正防止、および利用者が許可した場合の広告最適化のため、端末情報、広告識別子、IPアドレス、広告への反応に関する情報などがGoogleにより取得・利用される場合があります。詳細は<a href="https://policies.google.com/privacy?hl=ja">Googleプライバシーポリシー</a>をご確認ください。</p>
             <p>iOSのトラッキング許可は利用者が選択できます。許可しない場合でも、本アプリの基本機能を利用できます。</p>
           </section>
 
           <section>
-            <h3><span>05</span> 第三者提供</h3>
-            <p>本アプリは、法令に基づく場合を除き、利用者の画像や個人情報を第三者へ販売しません。前項の広告配信事業者による情報の取り扱いについては、同事業者のポリシーが適用されます。</p>
+            <h3><span>06</span> 第三者提供</h3>
+            <p>本アプリは、利用者の画像や顔データを第三者へ販売または提供しません。前項に記載した広告関連情報はGoogleにより取り扱われる場合がありますが、画像および顔データは一切含まれません。</p>
           </section>
 
           <section>
-            <h3><span>06</span> データの保存と削除</h3>
+            <h3><span>07</span> データの保存と削除</h3>
             <p>端末内の設定やフィルター履歴は、アプリの削除または端末設定によるデータ消去で削除できます。写真ライブラリへ保存した画像は、写真アプリから利用者自身で削除できます。</p>
           </section>
 
           <section>
-            <h3><span>07</span> 子どものプライバシー</h3>
+            <h3><span>08</span> 子どものプライバシー</h3>
             <p>本アプリは、子どもから意図的に個人情報を収集することはありません。</p>
           </section>
 
           <section>
-            <h3><span>08</span> ポリシーの変更・お問い合わせ</h3>
+            <h3><span>09</span> ポリシーの変更・お問い合わせ</h3>
             <p>機能、法令またはサービス内容の変更に応じ、本ポリシーを更新する場合があります。本ポリシーに関するお問い合わせは、App Storeの本アプリ配布ページに記載された開発者連絡先からお送りください。</p>
           </section>
         </article>
-        <p class="updated">制定日：2026年8月14日　最終更新日：2026年8月15日</p>
+        <p class="updated">制定日：2026年8月14日　最終更新日：2026年8月21日</p>
       </section>
 
       <section id="en" class="policy" lang="en" aria-labelledby="en-title">
         <h2 id="en-title">English</h2>
         <div class="summary">
           <strong>Your images are processed on your device.</strong>
-          <span>GunyaCam does not upload captured or selected photos to its own external servers.</span>
+          <span>GunyaCam does not transmit captured images, selected photos, or face data to the developer, advertising providers, or any other server.</span>
         </div>
 
         <p>GunyaCam (the “App”) respects your privacy and handles information as described below.</p>
@@ -103,41 +114,52 @@
 
           <section>
             <h3><span>02</span> Photos and Camera</h3>
-            <p>Camera previews, captured photos, and images selected from your photo library are used only to provide editing, saving, and sharing features. Image processing is generally performed on your device. The App does not upload images or facial feature data to its own servers, perform facial recognition, identify individuals, or infer personal attributes.</p>
+            <p>Camera previews, captured photos, and images selected from your photo library are used only to provide editing, saving, and sharing features. All image processing is performed on your device. The App does not upload images or facial feature data to any server, perform facial recognition, identify individuals, or infer personal attributes.</p>
           </section>
 
           <section>
-            <h3><span>03</span> Permissions</h3>
+            <h3><span>03</span> Face Data (Not Collected)</h3>
+            <p>The App and its developer do not collect face data. When a photo that a user actively captures or selects contains a face, the App accesses the image pixels only during the editing session. The App does not detect whether a face is present and does not extract, generate, or analyze face meshes, face maps, facial landmarks, facial coordinates, facial features, templates, identifiers, biometric information, or attributes such as age, gender, or emotion.</p>
+            <ul>
+              <li><strong>Use:</strong> Images are used only to apply user-selected Core Image filters to the entire image or a user-selected position on the device. They are not used for facial recognition, authentication, identification, profiling, advertising, or marketing.</li>
+              <li><strong>Sharing and transmission:</strong> The App does not automatically transmit, disclose, sell, or share images or face data with the developer’s servers, Google AdMob, analytics providers, or any other third party. AdMob cannot access images or face data. Only when the user explicitly selects Share does iOS provide the edited image to a destination chosen by the user through the system share sheet.</li>
+              <li><strong>Storage and retention:</strong> Images are processed in temporary on-device memory only during the editing session and are not retained by the App after that session ends. Because no face data is stored on a server, in a database, or in an app-owned file on the device, the developer has no retention period for face data.</li>
+              <li><strong>Deletion:</strong> Temporary images are discarded when the editing session ends. If the user selects Save, the edited image is stored in the user’s own photo library until the user deletes it in the Photos app. The developer does not retain a copy.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h3><span>04</span> Permissions</h3>
             <p>The App may request access to your camera and photo library when needed, and to your microphone if you use a supported feature that requires audio. You can change permissions at any time in your device settings.</p>
           </section>
 
           <section>
-            <h3><span>04</span> Advertising and Data Transmission</h3>
+            <h3><span>05</span> Advertising and Data Transmission</h3>
             <p>The App uses Google AdMob (Google Mobile Ads SDK). Google may collect and use device information, advertising identifiers, IP addresses, and ad interaction data to display and measure ads, prevent fraud, and personalize advertising when you permit it. See the <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a> for details.</p>
             <p>You can choose whether to allow tracking on iOS. Declining tracking does not prevent you from using the App’s core features.</p>
           </section>
 
           <section>
-            <h3><span>05</span> Sharing with Third Parties</h3>
-            <p>The App does not sell your images or personal information. Except where required by law, information is shared only as described above in connection with the advertising service, whose own privacy policy applies.</p>
+            <h3><span>06</span> Sharing with Third Parties</h3>
+            <p>The App does not sell or provide images or face data to third parties. Google may handle the advertising-related information described in Section 05, but that information never includes images or face data.</p>
           </section>
 
           <section>
-            <h3><span>06</span> Storage and Deletion</h3>
+            <h3><span>07</span> Storage and Deletion</h3>
             <p>Locally stored settings and filter history can be removed by deleting the App or clearing its data through device settings. Photos saved to your library can be deleted in the Photos app.</p>
           </section>
 
           <section>
-            <h3><span>07</span> Children’s Privacy</h3>
+            <h3><span>08</span> Children’s Privacy</h3>
             <p>The App does not knowingly collect personal information from children.</p>
           </section>
 
           <section>
-            <h3><span>08</span> Changes and Contact</h3>
+            <h3><span>09</span> Changes and Contact</h3>
             <p>We may update this policy when features, laws, or services change. For questions, please use the developer contact information shown on the App’s App Store product page.</p>
           </section>
         </article>
-        <p class="updated">Effective: August 14, 2026　Last updated: August 15, 2026</p>
+        <p class="updated">Effective: August 14, 2026　Last updated: August 21, 2026</p>
       </section>
 
       <footer>© 2026 GunyaCam. All rights reserved.</footer>
